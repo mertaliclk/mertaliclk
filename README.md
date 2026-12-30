@@ -1,5 +1,5 @@
 <a href="https://mertaliclk.com.tr/">
-  <img src="https://raw.githubusercontent.com/mertaliclk/portfolio_last/15d2c174ee26004b3f98afda141de04b04d2066a/public/og-image.jpg" width="100%" alt="Mert Ali Çelik, AI developer, with his golden retriever King overlooking the Bosphorus at sunset. Visit my portfolio.">
+  <img src="assets/data-never-lies.png" width="100%" alt="Data Never Lies — a retro computer beside waves of glowing data points. Visit my portfolio.">
 </a>
 
 <p align="center">
@@ -11,7 +11,7 @@
   <a href="mailto:mertali@alumni.sabanciuniv.edu">Email</a>
 </p>
 
-I work on **AI and data processing at ATEZ**, helping teams navigate customs rules for cross-border trade. I grew up playing basketball in İzmir and studied Computer Science and Engineering at Sabancı University.
+I’m **Mert Ali Çelik**. I work on **AI and data processing at ATEZ**, helping teams navigate customs rules for cross-border trade. I grew up playing basketball in İzmir and studied Computer Science and Engineering at Sabancı University.
 
 **Can you take a bike on the last Sunday ferry?** An AI assistant needs both the timetable and the bike policy to answer. I wrote a [four-question retrieval test in Python](https://mertaliclk.com.tr/blog/testing-retrieval-before-generation/) to check whether the model gets both pieces of evidence.
 
@@ -28,4 +28,4 @@ I work on **AI and data processing at ATEZ**, helping teams navigate customs rul
 
 I built [my portfolio](https://github.com/mertaliclk/portfolio_last) in **Next.js and TypeScript**. The view changes with the weather in İzmir. You can [compare routes through a maze](https://mertaliclk.com.tr/#demo-pathfinding) or [place points and watch K-means cluster them](https://mertaliclk.com.tr/#demo-kmeans).
 
-The golden retriever up top is **King**. I made him the star of [King’s Run](https://mertaliclk.com.tr/#kings-run), then built an interactive chart to see [how frame rate changes his jump height](https://mertaliclk.com.tr/blog/how-king-jumps/)
+I made my golden retriever **King** the star of [King’s Run](https://mertaliclk.com.tr/#kings-run), then built an interactive chart to see [how frame rate changes his jump height](https://mertaliclk.com.tr/blog/how-king-jumps/).
