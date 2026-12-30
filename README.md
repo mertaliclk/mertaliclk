@@ -11,9 +11,7 @@
   <a href="mailto:mertali@alumni.sabanciuniv.edu">Email</a>
 </p>
 
-I’m **Mert Ali Çelik**. I work on **AI and data processing at ATEZ**, helping teams navigate customs rules for cross-border trade. I grew up playing basketball in İzmir and studied Computer Science and Engineering at Sabancı University.
-
-**Can you take a bike on the last Sunday ferry?** An AI assistant needs both the timetable and the bike policy to answer. I wrote a [four-question retrieval test in Python](https://mertaliclk.com.tr/blog/testing-retrieval-before-generation/) to check whether the model gets both pieces of evidence.
+I build **AI tools** and **interactive web apps**. My [Python retrieval test](https://mertaliclk.com.tr/blog/testing-retrieval-before-generation/) checks whether an AI assistant gets the evidence it needs to answer a question.
 
 ## Selected projects
 
